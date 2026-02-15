@@ -4,7 +4,7 @@ A modern, responsive web app for discovering and shopping the latest trends in t
 
 ---
 
-## 🚀 [Live Demo on Vercel](https://ecommerce-brainwave-matrix-intern.vercel.app/)
+## 🚀 [Live Demo on Vercel]
 
 ---
 
@@ -37,16 +37,7 @@ A modern, responsive web app for discovering and shopping the latest trends in t
 
 ## 🛠️ Getting Started
 
-### ✅ Prerequisites
-- A modern web browser (Chrome, Firefox, Safari, Edge)
 
-### 📦 Installation
-
-Clone the repo:
-```sh
-git clone https://github.com/BlankName450/Brainwave_Matrix_Intern.git
-cd Brainwave_Matrix_Intern/E-commerce-app
-```
 Open `index.html` in your browser.  
 ✅ No server or build step needed.
 
@@ -88,7 +79,7 @@ Open `index.html` in your browser.
 ## 🙌 Acknowledgments
 
 - 🛒 Product Data: [DummyJSON](https://dummyjson.com/)
-- 💻 Code & UI: [@BlankName450](https://github.com/BlankName450)
+- 💻 Code & UI: [@Omar-Nagy99](https://github.com/Omar-Nagy99)
 - 🌐 Hosting: Vercel
 
 ---
