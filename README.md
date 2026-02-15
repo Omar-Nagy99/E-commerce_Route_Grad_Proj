@@ -4,7 +4,7 @@ A modern, responsive web app for discovering and shopping the latest trends in t
 
 ---
 
-## 🚀 [Live Demo on Vercel]
+## 🚀 [Live Demo on Vercel](https://e-commerce-route-grad-proj.vercel.app/)
 
 ---
 
@@ -31,15 +31,7 @@ A modern, responsive web app for discovering and shopping the latest trends in t
 
 ## 🚀 Live Demo
 
-👉 [Click here to view the app in action!](https://ecommerce-brainwave-matrix-intern.vercel.app/)
-
----
-
-## 🛠️ Getting Started
-
-
-Open `index.html` in your browser.  
-✅ No server or build step needed.
+👉 [Click here to view the app in action!](https://e-commerce-route-grad-proj.vercel.app/)
 
 ---
 
